@@ -1,0 +1,406 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    margin-left: 80px;
+    margin-right: 80px;
+}
+.navber{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    color: green;
+}
+
+.navber ul li{
+    list-style: none;
+    display: inline;
+}
+.navber a{
+    text-decoration: none;
+    margin: 30px;
+    color: green;
+}
+.medical-content{
+    display : flex;
+}
+nav {
+    display: flex;
+}
+nav .boy{
+    display: block;
+}
+.boy p{
+    margin-bottom: 30px;
+}
+.boy a{
+  padding: 20px; 
+  background-color: green; 
+  color: white;
+  text-decoration: none;
+}
+.boy h1{
+    width: 60%;
+    font-size: 50px;
+}
+div{
+    margin-bottom: 20px;
+}
+.boy p{
+    margin-top: 5px;
+    width: 80%;
+}
+.great{
+    background-color: green;
+    padding: 20px;
+    margin-top: 20px;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+.lamp{
+    display: flex;
+}
+.fool{
+    display: block;
+    text-align: center;
+    justify-content: space-between;
+    color: white;
+}
+
+.male{
+    display: flex;
+    margin-top: 30px;
+}
+.male h1 {
+   font-size: 60px;
+   margin-left: 110px;
+   width: 50%;
+}
+.male p{
+    font-size: 25px;
+    width: 60%;
+    margin-top: 10px;
+    margin-left: 0px;
+}
+.thanks{
+    text-align: center;
+    align-items: center11;
+}
+ .male div a{
+    font-size: 15px;
+    background-color: green;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+}
+.male div{
+    display: block;
+}
+ .goat div{
+    display: block;
+    margin-left: 30px;
+     background-color: transparent;
+    border: 1px;
+    border-color: black;
+    border-style: groove;
+    align-items: center;
+    margin-right: 50px;
+    margin-top: 20px;
+    
+}
+.goat img{
+    margin-left: 10px;
+    margin-top: 5px;
+}
+.goat div h3{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+.goat div p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 60%;
+     margin-left: 10px;
+}
+.goat div h4{
+   margin-top: 10px;
+    margin-left: 10px;
+}
+.img{
+    margin-right: 30px;
+}
+.seyi div{
+ display: block;
+    margin-left: 30px;
+     background-color: transparent;
+    border: 1px;
+    border-color: black;
+    border-style: groove;
+    align-items: center;
+    margin-right: 100px;
+    margin-top: 20px;
+    padding: 2px;   
+}
+.seyi img{
+   margin-left: 10px;
+    margin-top: 5px; 
+}
+.seyi div h3{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px; 
+}
+.seyi div p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 60%;
+     margin-left: 10px;
+}
+.seyi div h4{
+  margin-top: 10px;
+    margin-left: 10px;  
+}
+.seyi .land {
+    margin-right: 50px;
+}
+.make-an-appointment .appointment nav{
+display: block;
+align-items: center;
+text-align: center;
+}
+.information{
+    margin: 0;
+}
+.information .necessary-information .name{
+    gap: 20px;
+}
+
+.information .necessary-information {
+    display: block;
+    margin-left: 150px;
+}
+.information .necessary-information .link a{
+    text-decoration: none;
+    color: white;
+    background-color: green;
+    padding: 15px;
+    margin-top: 40px;
+}
+.information .necessary-information .Message{
+    margin-bottom: 20px;
+}
+.information{
+    display: flex;
+    gap: 250px;
+}
+
+
+.Feedback{
+    display: flex;
+
+}
+.Feedback-context{
+    display: flex;
+    gap: 40px;
+}
+
+.Feedback .icon-img img{
+    width: 30px;
+    height: 30px;
+}
+
+.complements{
+    background-color: limegreen;
+    padding: 20px;
+}
+.complements h2{
+    margin-bottom: 5px;
+}
+.complements p{
+    margin-bottom: 10px;
+}
+.Feedback-context div{
+background-color: white;
+padding: 15px;
+border-radius: 20px;
+}
+.news div{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.latest-tip .fruit{
+    display: flex;
+    text-align: center;
+}
+.latest-tip .fruit h2{
+    color: green;
+}
+.latest-tip .virus{
+    display: flex;
+    text-align: center;
+}
+.latest-tip .virus h2{
+    color: green;
+}
+.latest-tip .medicine{
+    display: flex;
+    text-align: center;
+}
+.latest-tip .medicine h2{
+    color: green;
+}
+.latest-tip .MEDICINE{
+    border-style: groove;
+    padding: 10px;
+}
+.latest-tip .VIRUS{
+    border-style:groove;
+    padding: 10px;
+}
+.latest-tip .FRUIT{
+  border-style: groove;
+  padding: 10px; 
+}
+.latest-tip .FRUIT a{
+    font-size: 30px;
+    text-decoration: none;
+    color: green;
+    margin-top: 15px;
+}
+.latest-tip .VIRUS a{
+ font-size: 30px;
+    text-decoration: none;
+    color: green;
+    margin-top: 15px;   
+}
+.latest-tip .MEDICINE a{
+  font-size: 30px;
+    text-decoration: none;
+    color: green;
+    margin-top: 15px;  
+}
+.latest-tip .MEDICINE h1{
+     width: 90%;
+    margin-bottom: 10px;
+}
+.latest-tip .MEDICINE p{
+   width: 80%;
+    margin-bottom: 10px; 
+     font-size: 20px;
+} 
+
+.latest-tip .VIRUS h1{
+    width: 80%;
+    margin-bottom: 10px;
+}
+.latest-tip .VIRUS p{
+    width: 80%;
+    margin-bottom: 10px;
+     font-size: 20px;
+}
+
+.latest-tip .FRUIT h1{
+    width: 80%;
+    margin-bottom: 10px; 
+}
+.latest-tip .FRUIT p{
+ width: 80%;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+.latest-tip{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    gap: 20px;
+}
+.about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: green;
+}
+.about div ul li{
+    list-style: none;
+    color: white;
+    margin-left: 20px;
+    margin-top: 15px;
+}
+.about div a{
+  text-decoration: none;
+  color: white;
+  margin-left: 40px;
+  line-height: 1.5;
+}
+.about div h1{
+    color: whitesmoke;
+}
+
+@media only screen and (max-width:850px){
+    .navber ul li{
+        display: none;
+    }
+.medical-content{
+  flex-direction: column;
+}
+nav{
+    flex-direction: column;
+}
+
+.medical-content img{
+   width: 20px;
+}
+ .healthcare .client img{
+ width: 300px;
+}
+ .healthcare .boy h1{
+    width: 125%;
+ }
+.male{
+    flex-direction: column;
+}
+.male h1{
+    width: 60%;
+}
+.male p{
+    width: 110%;
+}
+.information{
+    flex-direction: column;
+}
+.Feedback{
+    flex-direction: column;
+}
+.Feedback-context{
+    flex-direction: column;
+}
+.latest-tip{
+    flex-direction: column;
+}
+.latest-tip .FRUIT img {
+    width: 380px;
+}
+.latest-tip .VIRUS img{
+    width: 380px;
+}
+.latest-tip .MEDICINE img{
+    width: 380px;
+}
+.about{
+    flex-direction: column;
+}
+.information .necessary-information .number{
+    flex-direction: column;
+}
+
+}
+
+
+
+
+
